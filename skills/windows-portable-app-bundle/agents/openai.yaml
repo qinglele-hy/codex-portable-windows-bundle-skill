@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows Portable Bundles"
+  short_description: "Package portable Windows app ZIPs."
+  default_prompt: "Use this skill to package Windows apps and selected configs into portable ZIP bundles."
